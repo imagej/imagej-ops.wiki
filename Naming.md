@@ -4,7 +4,7 @@ Each op has a name, which is not necessarily unique. This allows multiple "overl
 
 Ops may optionally have a namespace. This is similar to packages in Java and similar features in other languages. The namespace is expressed as a prefix; such ops are referenced by their namespace, followed by a dot, followed by the op name. Ops without a namespace belong to the "global" namespace, with no prefix or dot. Two ops with the same name but different namespaces do not "overload" or "override" one other.
 
-The naming convention for both namespaces and op names is to use an alphameric string, all lower case. 
+The naming convention for both namespaces and op names is to use an alphameric string, in lower camel case. 
 
 ## How are the Java classes named?
 
