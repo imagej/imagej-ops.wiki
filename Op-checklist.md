@@ -25,5 +25,5 @@ This checklist serves developers to validate an `Op` implementation.
 
 * [ ] `final` method arguments
 * [ ] Caching of OpService.
-
+* [ ] Use imagej-ops code-formater and cleanup [settings](https://github.com/imagej/imagej/tree/master/config) 
 
