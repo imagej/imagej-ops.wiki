@@ -3,7 +3,7 @@ This checklist serves developers to validate an `Op` implementation.
 #### Annotation
 
 * [ ] `@Plugin(type = Ops.<Namespace>.<Name>.class)`
-* [ ] `@Parameter`
+* [ ] `@Parameter(type = INPUT/OUTPUT)`
 
 #### Documentation
 
