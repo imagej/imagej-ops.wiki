@@ -20,4 +20,4 @@ We use the following guidelines:
 
 ## How are the built-in method signatures structured?
 
-The `OpService` provides built-in type-safe methods corresponding to all ops available in the core OPS library. These methods are consistent with the patterns discussed above: global ops have methods directly in `OpService`, while the ops of a particular namespace are accessible via their `Namespace` class, which is accessible from the `OpService`. For example, to call a `math.add` op, you would write `ops.math().add(...)`, where `ops` is a reference to the `OpService` instance.
+The `OpService` provides built-in type-safe methods corresponding to all ops available in the core Ops library. These methods are consistent with the patterns discussed above: global ops have methods directly in `OpService`, while the ops of a particular namespace are accessible via their `Namespace` class, which is accessible from the `OpService`. For example, to call a `math.add` op, you would write `ops.math().add(...)`, where `ops` is a reference to the `OpService` instance.
